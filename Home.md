@@ -21,8 +21,11 @@ catalogo de produto -> adicionar produto
 
 ### Criar listener local
 -> destino de evento -> adicionar ouvinte local
+
 Seguir os passos a seguir no terminal
+
 $ stripe login
+
 $ stripe listen --forward-to localhost:3000/api/webhooks/stripe 
  
 copiar a secret e colocar no .env STRIPE_WEBHOOK_SECRET=whsec_0dc5ea115df18e408d00c5d7f3cc1ce78f....
