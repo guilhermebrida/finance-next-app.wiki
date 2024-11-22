@@ -31,7 +31,8 @@ copiar a secret e colocar no .env STRIPE_WEBHOOK_SECRET=whsec_0dc5ea115df18e408d
 
 ### Adicionar no .env NEXT_PUBLIC_STRIPE_CUSTOMER_PORTAL_URL="https://billing.stripe.com/p/login/test_..."
 Configurações -> Faturamento -> Portal do Cliente
-![image](https://github.com/user-attachments/assets/6f8e38ac-1346-41af-9582-52ad0f64b4d0)
+![image](https://github.com/user-attachments/assets/75a7a2de-6214-46ab-be16-b9e682e43804)
+
 
 
 ### Adicionar OpenAI API Key
