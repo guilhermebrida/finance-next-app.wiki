@@ -37,4 +37,5 @@ Configurações -> Faturamento -> Portal do Cliente
 
 ### Adicionar OpenAI API Key
 open AI API -> settings -> API Keys -> Create new secret key
+
 OPENAI_API_KEY="sk-proj-nvj..."
