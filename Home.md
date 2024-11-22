@@ -19,11 +19,14 @@ catalogo de produto -> adicionar produto
 ### Adicionar no .env a STRIPE_PREMIUM_PLAN_PRICE_ID (copiar ID do preço)
 ![image](https://github.com/user-attachments/assets/d6c60059-b297-4da0-81ef-198dc34a9dec)
 
-###Criar listener local
+### Criar listener local
 -> destino de evento -> adicionar ouvinte local
 Seguir os passos a seguir no terminal
 $ stripe login
-$ stripe listen --forward-to localhost:3000/api/webhooks/stripe   => copiar a secret e colocar no .env STRIPE_WEBHOOK_SECRET
+$ stripe listen --forward-to localhost:3000/api/webhooks/stripe 
+ 
+copiar a secret e colocar no .env STRIPE_WEBHOOK_SECRET=whsec_0dc5ea115df18e408d00c5d7f3cc1ce78f....
+
 ![image](https://github.com/user-attachments/assets/e3787b85-9a53-4815-b7a7-f526a144af3b)
 
 ### Adicionar no .env NEXT_PUBLIC_STRIPE_CUSTOMER_PORTAL_URL="https://billing.stripe.com/p/login/test_..."
@@ -31,4 +34,6 @@ Configurações -> Faturamento -> Portal do Cliente
 ![image](https://github.com/user-attachments/assets/fe3562a9-ac89-4417-af01-dc68c197fe84)
 
 
-
+### Adicionar OpenAI API Key
+open AI API -> settings -> API Keys -> Create new secret key
+OPENAI_API_KEY="sk-proj-nvj..."
